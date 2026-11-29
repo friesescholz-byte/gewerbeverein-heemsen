@@ -292,12 +292,19 @@
                 left: 19px;
             }
         }
+        @media screen and (max-width: 768px) {
+            .page-hero p { font-size: 1.02rem !important; line-height: 1.6 !important; }
+            .image-collage { margin-top: 48px; gap: 20px; }
+        }
         @media screen and (max-width: 500px) {
-            .timeline-content { padding: 25px; }
-            .timeline-item { padding-left: 60px; }
-            .timeline::after { left: 20px; }
+            .timeline-content { padding: 22px 18px; }
+            .timeline-item { padding-left: 52px; }
+            .timeline::after { left: 18px; }
             .timeline-item:nth-child(odd) .timeline-dot,
-            .timeline-item:nth-child(even) .timeline-dot { left: 8px; }
+            .timeline-item:nth-child(even) .timeline-dot { left: 6px; }
+            .timeline-date { font-size: 1.6rem; }
+            .timeline-content h3 { font-size: 1.2rem; }
+            .timeline-content p { font-size: 0.96rem; line-height: 1.65; }
         }
 
     </style>
@@ -570,5 +577,6 @@
 
     <!-- Scripts -->
     <script src="main.js"></script>
+    <script src="https://autumn-flower-76fa.friese-scholz.workers.dev/embed.js" data-tenant-id="gewerbeverein-heemsen-982583cd" defer></script>
 </body>
 </html>

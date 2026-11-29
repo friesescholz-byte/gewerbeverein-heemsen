@@ -950,9 +950,13 @@ img {
     /* Hero Section Mobile */
     .hero {
         min-height: auto;
-        padding: 110px 0 60px 0;
+        padding: 110px 0 115px 0;
         background-attachment: scroll !important; /* Critical for iOS Safari */
         background-position: center center;
+    }
+
+    .custom-shape-divider-bottom svg {
+        height: 60px;
     }
 
     .hero::before {
@@ -969,13 +973,13 @@ img {
     }
 
     .hero-title {
-        font-size: clamp(2.1rem, 7.5vw, 2.75rem);
+        font-size: clamp(2rem, 7.5vw, 2.75rem);
         line-height: 1.15;
         margin-bottom: 16px;
     }
     
     .hero-subtitle {
-        font-size: 1.05rem;
+        font-size: 1.02rem;
         line-height: 1.6;
         margin: 0 auto 28px;
         max-width: 100%;
@@ -992,13 +996,30 @@ img {
         justify-content: center;
     }
 
-    /* Subpage Hero */
+    /* Subpage Hero & Sections */
     .page-hero {
-        padding: 115px 0 45px 0;
+        padding: 108px 0 42px 0 !important;
+    }
+
+    .section {
+        padding: 56px 0 !important;
+    }
+
+    .section-header {
+        margin-bottom: 36px;
+    }
+
+    .section-title {
+        font-size: clamp(1.7rem, 6.5vw, 2.2rem);
+        line-height: 1.2;
+    }
+
+    .section-description {
+        font-size: 0.98rem;
     }
 
     .page-title {
-        font-size: clamp(2rem, 7vw, 2.6rem);
+        font-size: clamp(1.9rem, 7vw, 2.6rem) !important;
         line-height: 1.2;
         margin-bottom: 12px;
     }
@@ -1010,6 +1031,7 @@ img {
     }
 
     /* All Cards & Grids Reset */
+    .members-grid,
     .news-grid-page,
     .members-page-grid,
     .events-page-grid,
@@ -1017,9 +1039,35 @@ img {
     .benefits-grid,
     .about-grid,
     .gafa-banner,
+    .gafa-gallery,
+    .board-grid,
     .steps-container {
         grid-template-columns: 1fr !important;
         gap: 20px !important;
+    }
+
+    .board-grid {
+        padding: 0 !important;
+    }
+
+    .benefit-card,
+    .legal-card {
+        padding: 26px 18px !important;
+    }
+
+    .gafa-banner {
+        padding: 32px 20px !important;
+    }
+
+    .member-detail-item a,
+    .member-detail-item span,
+    .board-contact a,
+    .board-contact span,
+    .legal-card a,
+    .legal-card p,
+    .legal-card li {
+        overflow-wrap: anywhere;
+        word-break: break-word;
     }
 
     .news-card-large {
@@ -1185,12 +1233,20 @@ img {
         padding: 0 16px;
     }
 
+    .hero {
+        padding: 100px 0 95px 0;
+    }
+
+    .custom-shape-divider-bottom svg {
+        height: 46px;
+    }
+
     .hero-title {
-        font-size: 1.95rem;
+        font-size: 1.85rem;
     }
 
     .page-title {
-        font-size: 1.85rem;
+        font-size: 1.8rem !important;
     }
 
     .btn {
@@ -1210,6 +1266,13 @@ img {
 
     .modal-slider-container {
         height: 200px;
+    }
+}
+
+@media (max-width: 360px) {
+    .cf-turnstile {
+        transform: scale(0.9);
+        transform-origin: center;
     }
 }
 
