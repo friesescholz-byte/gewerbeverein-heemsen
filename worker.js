@@ -15,6 +15,19 @@ export default {
       return new Response(null, { headers: corsHeaders });
     }
 
+    // Redirect legacy /portal/* URLs (from Google index) to new routes
+    if (url.pathname.startsWith('/portal/')) {
+      const p = url.pathname.toLowerCase();
+      let dest = '/';
+      if (p.includes('impressum')) dest = '/impressum';
+      else if (p.includes('datenschutz')) dest = '/datenschutz';
+      else if (p.includes('termine')) dest = '/termine';
+      else if (p.includes('mitglieder')) dest = '/mitglieder';
+      else if (p.includes('aktuell')) dest = '/aktuelles';
+      else if (p.includes('gafa')) dest = '/gafa';
+      return Response.redirect(new URL(dest, url.origin).toString(), 301);
+    }
+
     // Helper: Turnstile Verification
     async function verifyTurnstile(token, secretKey, remoteIp) {
       if (!token) return false;
