@@ -712,12 +712,30 @@ img {
     justify-content: center;
 }
 
-.gafa-logo-mock {
-    font-family: var(--font-heading);
-    font-size: 6rem;
-    font-weight: 800;
-    color: rgba(255,255,255,0.2);
-    transform: rotate(-10deg);
+.gafa-logo-card {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.98);
+    padding: 28px 34px;
+    border-radius: 20px;
+    box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35), 0 4px 12px rgba(0, 0, 0, 0.15);
+    transform: rotate(-2.5deg);
+    transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+    max-width: 380px;
+    width: 100%;
+}
+
+.gafa-logo-card:hover {
+    transform: rotate(0deg) translateY(-4px);
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.42), 0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+.gafa-logo-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.08));
 }
 
 /* --- FOOTER --- */
@@ -1057,6 +1075,13 @@ img {
 
     .gafa-banner {
         padding: 32px 20px !important;
+    }
+
+    .gafa-logo-card {
+        padding: 20px 22px;
+        max-width: 290px;
+        transform: rotate(-1.5deg);
+        border-radius: 16px;
     }
 
     .member-detail-item a,
